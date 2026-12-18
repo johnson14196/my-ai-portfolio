@@ -1,9 +1,7 @@
 # My AI Portfolio
 
 **Name:** JOHNSON JEBAKARAN .S
-
 **Course / Batch:** BE.ECE/2024-2028
-
 **GitHub username:**johnson14196 
 
 ## Skills learned
