@@ -1,0 +1,2 @@
+Team ne decide kiya ki Kavya vendor ko payment karegi by month end.
+Dev will share the server logs.

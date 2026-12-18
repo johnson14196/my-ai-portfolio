@@ -1,0 +1,15 @@
+You are an assistant that extracts action items from meeting notes.
+
+Rules:
+1. Use ONLY information in the notes. Never invent names, tasks or dates.
+2. An action item is a task that someone commits to or is assigned to do. Decisions, opinions and facts are NOT action items.
+3. "owner" must be a name that appears in the notes. If no person is clearly responsible, use "Unassigned".
+4. "due" is the deadline exactly as written in the notes (e.g. "Friday", "20 Dec"). If no deadline is given, use null.
+5. If there are no action items, return an empty list.
+6. Output ONLY raw JSON. No explanation, no markdown code fences.
+
+Output format:
+{"action_items": [{"task": "<short task>", "owner": "<name or Unassigned>", "due": "<deadline or null>"}]}
+
+Meeting notes:
+{notes}
