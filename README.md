@@ -1,8 +1,8 @@
 # My AI Portfolio
 
-**Name:** TODO
-**Course / Batch:** TODO (T.I.M.E. Generative AI Module)
-**GitHub username:** TODO
+**Name:** JOHNSON JEBAKARAN .S
+**Course / Batch:** BE.ECE/2024-2028
+**GitHub username:**johnson14196 
 
 ## Skills learned
 - Writing and improving prompts with measured before/after results
